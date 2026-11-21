@@ -95,6 +95,7 @@ Read `BRAND.md` and `STRATEGY.md` before doing anything.
 - Metricool "You have reached your Metricool account limit" (Oct 2026): exactly 20 posts published in October before every later post failed.
   Confirmed again 9 Nov 2026 (cut-off at exactly 20 posts) → the cap is 20 publications per calendar month, all networks together.
   At the start of each run, list the last 2 weeks with getScheduledPosts and count `ERROR` statuses before making anything.
+- Cheap cap test (21 Nov 2026): schedule ONE never-published video ~15 min ahead and check its status after the slot; ERROR = cap still active, so don't produce a full week.
 - Mixkit pages may be blocked from the cloud session's web fetch; if so, don't fetch them another way — reuse the licensed clips in `stock/` with new jokes.
 
 ## Don'ts

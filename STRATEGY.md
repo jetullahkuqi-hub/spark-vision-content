@@ -5,6 +5,37 @@ Rule from the owner: **keep changing the strategy and follow what works.**
 
 ---
 
+## Run of Sat 21 Nov 2026 · ⚠️ STILL BLOCKED (Metricool 20-posts/month cap) — 3rd week in a row
+
+**Status:** nothing published 14–21 Nov on either network; nothing was scheduled after 14 Nov.
+**Live test today:** scheduled one never-seen TikTok (chat-screen-time) for 21 Nov 11:05 → it failed at 11:05 with
+`"You have reached your Metricool account limit."` So the plan was **not** upgraded and the cap is still used up for November.
+**This run made no new content and scheduled nothing for 22–28 Nov**, since every post would fail. The cap should reset on **1 Dec**.
+
+**Instagram, last 7 days (no new posts):** followers flat at **379** (0 gained / 0 lost). Account reach 28–60 people a day
+(views 50–103/day), all from old posts and the profile.
+- Best all-time of ours (updated): Reel likes-dont-pay-bills (reach ~672) · Reel followers-arent-clients: reach **573**, 685 views,
+  5 likes, 1 share, avg watch **1.5 s**, skip rate **92.9 %**.
+- Worst: feed posts of 8–9 Nov, reach 21–24 each.
+
+**TikTok, final numbers for the 15 videos of 8–9 Nov:**
+- Best: chat-the-brief **1155** views · meme-draft-14 **755** (1 comment) · "day 1 vs day 47" text **738** · chat-website-by-monday **546** · chat-clean-but-sliders **457**.
+- Worst: Monday 9 Nov batch: **2, 3, 3, 9, 16** views (the 07:00 and 08:30 slots got 2–3).
+- Shares 0 on all; completion/watch-time not returned by the API for these.
+
+**Strategy changes (decided now, to apply as soon as publishing works):**
+1. **Volume is the real problem, not content.** With the cap at 20/month, 91 posts/week is impossible; ~5/week is the maximum.
+   And the data says even without the cap, the first ~6 TikToks of a day get 300–1155 views and the rest get 2–23.
+2. **If the cap stays (from 1 Dec, 20 posts/month):** ~5 per week = **2 IG Reels + 3 TikToks** (chat skits first, memes second),
+   all in the 10:00–15:00 window (our 08:00–14:00 TikToks got the views; 07:00–08:30 the fewest). Feed posts pause; the grid
+   can wait. Use only the strongest already-made, never-published items (no new production needed for December).
+3. **If the plan is upgraded:** keep IG 3/day (owner's rule), but run TikTok at **4/day for one week** as the experiment.
+4. **IG experiment (first week that publishes):** Reels that open on a moving chat bubble or stock clip instead of text on navy, to beat the 93 % skip rate.
+5. **TikTok experiment:** "chat skit part 2" sequels of the top video (the-brief) to see if a winning premise repeats.
+- Ready stock, never seen by anyone: ~55 TikToks and ~18 IG items from the 8 Nov week (failed, not published) — reuse first.
+
+---
+
 ## Run of Sat 14 Nov 2026 · ⚠️ PUBLISHING BLOCKED AGAIN (Metricool 20-posts/month cap)
 
 **Blocker (confirmed):** in November exactly **20** posts published (Sun 8: 3 IG + 10 TikTok; Mon 9 until 13:30: 2 IG + 5 TikTok).
