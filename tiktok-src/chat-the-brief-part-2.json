@@ -1,0 +1,17 @@
+{
+ "type": "chat",
+ "duration": 13.8,
+ "music_seed": 233,
+ "caption": "The \"everything, everyone, yesterday\" client [[is back]]:",
+ "contact": "Client",
+ "messages": [
+  {"from": "them", "t": "Hi again! Loved the logo", "at": 0.2, "typing": false},
+  {"from": "us", "t": "Amazing! Any changes?", "at": 1.8},
+  {"from": "them", "t": "Only one", "at": 3.3},
+  {"from": "us", "t": "Sure, which one?", "at": 4.7},
+  {"from": "them", "t": "Can it be a different logo", "at": 6.2},
+  {"from": "us", "t": "Deadline?", "at": 7.8},
+  {"from": "them", "t": "Still yesterday", "at": 9.2}
+ ],
+ "end": {"at": 10.8, "line": "Part 3 when he sees the [[website.]]", "cta": "FOLLOW FOR PART 3"}
+}

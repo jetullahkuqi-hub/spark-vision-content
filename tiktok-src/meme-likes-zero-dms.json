@@ -1,0 +1,12 @@
+{
+ "type": "meme",
+ "music_seed": 247,
+ "caption": "When the post gets 500 likes and [[zero DMs]]",
+ "cap_size": 80,
+ "clip": "stock/mixkit-4508.mp4",
+ "start": 0.5,
+ "length": 7.0,
+ "cx": 0.5,
+ "cy": 0.45,
+ "end": {"line": "Likes don't pay [[bills.]] Clients do.", "cta": "FOLLOW @SPARK_VISIONN"}
+}

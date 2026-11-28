@@ -5,6 +5,38 @@ Rule from the owner: **keep changing the strategy and follow what works.**
 
 ---
 
+## Run of Sat 28 Nov 2026 · cap still active in November → cap-safe plan for Tue 1 – Sat 5 Dec (5 posts)
+
+**Cap test today:** TikTok chat-post-at-3am scheduled for 28 Nov 11:05 → `ERROR "You have reached your Metricool account limit."`
+The plan was **not** upgraded. 4th week with nothing published (last publication: Mon 9 Nov 13:30). Cap should reset on 1 Dec (20/month).
+
+**Instagram, 21–27 Nov (0 new posts):** followers **379 → 378** (first loss). Account reach 28–74/day, one spike of **246 on 26 Nov**
+(older posts / profile). All-time of ours (updated): Reel likes-dont-pay-bills reach **675**, 917 views, 95.6 % skip ·
+followers-arent-clients reach **577**, 689 views, 92.6 % skip · worst: what-we-do-in-10-seconds 49, stop-posting-start-planning 51.
+Owner's own: golden eagle product reel now **5003 reach / 7762 views / 126 likes / 17 shares**, 69.5 % skip, 5.4 s avg watch;
+"DM LAUNCH" reel 170 reach, 69.5 % skip, 6.2 s avg watch → real footage holds viewers ~4× longer than our text Reels (1.2–1.5 s).
+
+**TikTok, 21–27 Nov (0 new videos):** final numbers of the 15 published in Nov unchanged: best chat-the-brief **1155**, meme-draft-14 **755**,
+day-1-vs-day-47 **738**; worst the Mon 9 Nov 07:00–09:30 batch (**2–3 views**). Shares 0; watch-time not returned.
+
+**Decisions:**
+1. **December runs on the 20-post budget**: ~5 posts/week (2 IG Reels + 3 TikToks), one per day at the best slot, so the month never hits the wall.
+   Feed posts stay paused (they reached ~22 people each); the owner's 3-IG + 10-TikTok rule resumes the day the plan is upgraded.
+2. **Times:** Metricool best-time puts **10:00** as the peak on both networks (Tue–Sat). TikToks at 10:00; IG Reels stay at 18:00 (our two best Reels went out at 18:00).
+3. Only chat skits / memes / hot-take themes that already proved themselves; no tip lists.
+
+**Experiments (1–5 Dec):**
+- **IG – moving first frame:** both Reels open on motion instead of text on navy: Wed 2 the TikTok winner *chat-the-brief* (first cross-post of
+  a chat skit to IG), Fri 4 a new meme Reel *meme-likes-zero-dms* (stock clip + the "likes don't pay bills" theme, our best IG idea).
+  Success = skip rate under 85 % and avg watch over 3 s (baseline 93–96 %, 1.2–1.5 s).
+- **TikTok – sequel:** Tue 1 *chat-the-brief-part-2* ("the brief client is back", end card "follow for part 3"). Success = ≥ 500 views or more
+  follows than an average video. If it wins, make part 3 next week.
+- Control TikToks: chat-start-over (Thu 3) and meme-great-exposure (Sat 5), both made earlier and never seen.
+
+**Plan files:** `weeks/2026-12-01.json` (2 IG Reels), `weeks/tiktok-2026-12-01.json` (3 TikToks). Budget left for December after this week: 15.
+
+---
+
 ## Run of Sat 21 Nov 2026 · ⚠️ STILL BLOCKED (Metricool 20-posts/month cap) — 3rd week in a row
 
 **Status:** nothing published 14–21 Nov on either network; nothing was scheduled after 14 Nov.

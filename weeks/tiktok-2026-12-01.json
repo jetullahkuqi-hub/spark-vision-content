@@ -1,0 +1,33 @@
+[
+ {
+  "date": "2026-12-01T10:00:00",
+  "network": "tiktok",
+  "type": "VIDEO",
+  "path": "tiktok/chat-the-brief-part-2.mp4",
+  "format": "chat",
+  "experiment": "sequel of top video (the-brief, 1155 views)",
+  "title": "the brief client is back 💀 part 2",
+  "text": "part 2: he loved the logo. he wants a different logo 💀 part 3?\n\n#clientsbelike #designerlife #agencylife #graphicdesign #freelancer #sparkvision #fyp",
+  "new": true
+ },
+ {
+  "date": "2026-12-03T10:00:00",
+  "network": "tiktok",
+  "type": "VIDEO",
+  "path": "tiktok/chat-start-over.mp4",
+  "format": "chat",
+  "title": "\"can we start over?\" 😭",
+  "text": "\"can we start over?\" at 95% done 😭 who's been here?\n\n#clientsbelike #designerlife #agencylife #freelancer #relatable #sparkvision #fyp",
+  "new": false
+ },
+ {
+  "date": "2026-12-05T10:00:00",
+  "network": "tiktok",
+  "type": "VIDEO",
+  "path": "tiktok/meme-great-exposure.mp4",
+  "format": "meme",
+  "title": "\"it's great exposure\" 😂",
+  "text": "exposure doesn't pay rent 😂 tag a freelancer who's heard this\n\n#freelancer #clientsbelike #designerlife #agencylife #relatable #sparkvision #fyp",
+  "new": false
+ }
+]
