@@ -1,0 +1,16 @@
+{
+ "type": "chat",
+ "duration": 12.8,
+ "music_seed": 257,
+ "caption": "Every agency in [[December]]:",
+ "contact": "Client",
+ "messages": [
+  {"from": "them", "t": "Can we do a Christmas campaign?", "at": 0.2, "typing": false},
+  {"from": "us", "t": "Love it! When does it start?", "at": 1.8},
+  {"from": "them", "t": "Tomorrow", "at": 3.3},
+  {"from": "us", "t": "Products? Photos? Offer?", "at": 4.9},
+  {"from": "them", "t": "We'll decide that tomorrow too", "at": 6.5},
+  {"from": "us", "t": "Ho ho... oh no", "at": 8.1}
+ ],
+ "end": {"at": 9.8, "line": "Plan December in [[November.]]", "cta": "FOLLOW FOR MORE"}
+}

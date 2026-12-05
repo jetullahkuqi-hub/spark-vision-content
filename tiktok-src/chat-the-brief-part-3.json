@@ -1,0 +1,17 @@
+{
+ "type": "chat",
+ "duration": 13.8,
+ "music_seed": 251,
+ "caption": "The \"everything, everyone, yesterday\" client saw the [[website]]:",
+ "contact": "Client",
+ "messages": [
+  {"from": "them", "t": "Saw the website!", "at": 0.2, "typing": false},
+  {"from": "us", "t": "And?", "at": 1.6},
+  {"from": "them", "t": "Love it. One idea", "at": 3.0},
+  {"from": "us", "t": "Go on", "at": 4.4},
+  {"from": "them", "t": "Put every page on the homepage", "at": 5.9},
+  {"from": "us", "t": "...so one very long page?", "at": 7.5},
+  {"from": "them", "t": "Yes. By yesterday", "at": 9.1}
+ ],
+ "end": {"at": 10.8, "line": "Part 4 when he sees the [[invoice.]]", "cta": "FOLLOW FOR PART 4"}
+}

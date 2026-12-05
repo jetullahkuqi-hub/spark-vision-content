@@ -5,6 +5,43 @@ Rule from the owner: **keep changing the strategy and follow what works.**
 
 ---
 
+## Run of Sat 5 Dec 2026 · publishing works again (cap reset on 1 Dec) → plan Tue 8 – Fri 11 Dec (4 posts)
+
+**Status:** all 5 posts of 1–5 Dec published on time (no ERROR). December budget: **5 of 20 used, 15 left for 6–31 Dec**
+→ ~4 per week (4 / 4 / 4 / 3). The owner's 3 IG + 10 TikTok a day still needs a higher Metricool plan.
+
+**TikTok, 1–5 Dec (3 videos):**
+| Video | Views | Likes |
+|---|---|---|
+| chat-the-brief-part-2 (Tue 1, 10:00) | **1746** — best video ever (part 1: 1155) | 5 |
+| chat-start-over (Thu 3, 10:00) | 180 | 2 |
+| meme-great-exposure (Sat 5, 10:00) | too new, not measured yet | – |
+Followers: 6 gained on TikTok (29 Nov / 2 Dec). Shares/comments still 0; watch-time not returned by the API.
+→ **Sequel experiment = clear win.** A recurring character beats a stand-alone skit (1746 vs 180 in the same slot).
+
+**Instagram, 1–5 Dec (2 Reels):**
+| Reel | Reach | Views | Avg watch | Skip rate |
+|---|---|---|---|---|
+| chat-the-brief cross-post (Wed 2, 18:00) | **29** | 44 | **4.05 s** | **81.3 %** |
+| meme-likes-zero-dms (Fri 4, 18:00) | not in the API yet | | | |
+Baseline (text Reels): reach 570–675, avg watch 1.5 s, skip 93 %. Followers 378 → 377. Account reach peaked 238 on 2 Dec.
+→ **Moving first frame works for retention** (watch time ×2.7, skip −12 pts) but reach collapsed: IG barely pushed it to non-followers.
+
+**Decisions:**
+1. Budget goes where reach is: **3 TikToks + 1 IG Reel this week**, all at **10:00** (Metricool best time on both networks, Tue–Fri).
+2. TikTok: the "brief client" becomes a **weekly Tuesday series** (part 3 on Tue 8, part 4 "the invoice" next week).
+3. IG: keep the chat/meme format (it holds viewers) but fix distribution.
+
+**Experiments (8–11 Dec):**
+- **IG – Trial Reel:** Wed 9, 10:00, chat-the-brief-part-2 as an Instagram *Trial Reel* (shown to non-followers first).
+  Success = reach above 300 with skip under 85 %. If it wins, every IG Reel becomes a Trial Reel first.
+- **TikTok – seasonal hook:** Thu 10 new chat *christmas-campaign* ("Every agency in December"). Compare with the series and with
+  chat-friday-5pm (Fri 11, posted on a Friday on purpose = timely hook vs evergreen).
+
+**Plan files:** `weeks/2026-12-08.json` (1 IG Trial Reel), `weeks/tiktok-2026-12-08.json` (3 TikToks). Budget left after this week: 11.
+
+---
+
 ## Run of Sat 28 Nov 2026 · cap still active in November → cap-safe plan for Tue 1 – Sat 5 Dec (5 posts)
 
 **Cap test today:** TikTok chat-post-at-3am scheduled for 28 Nov 11:05 → `ERROR "You have reached your Metricool account limit."`
