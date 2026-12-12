@@ -1,0 +1,12 @@
+{
+ "type": "meme",
+ "music_seed": 91,
+ "caption": "When the client says \"let's pick this up in [[January]]\"",
+ "clip": "stock/mixkit-43831.mp4",
+ "start": 0.5,
+ "length": 7.0,
+ "cx": 0.5,
+ "cy": 0.45,
+ "end": {"line": "Best gift of the [[year.]]", "cta": "FOLLOW FOR MORE", "length": 2.2},
+ "cap_size": 76
+}

@@ -1,0 +1,12 @@
+{
+ "type": "meme",
+ "music_seed": 77,
+ "caption": "Me turning on \"out of office\" after the [[last December post]]",
+ "clip": "stock/mixkit-4954.mp4",
+ "start": 1.0,
+ "length": 7.0,
+ "cx": 0.5,
+ "cy": 0.5,
+ "end": {"line": "See you in [[January.]]", "cta": "FOLLOW FOR MORE", "length": 2.2},
+ "cap_size": 76
+}

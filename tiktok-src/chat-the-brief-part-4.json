@@ -1,0 +1,17 @@
+{
+ "type": "chat",
+ "duration": 13.8,
+ "music_seed": 263,
+ "caption": "The \"everything, everyone, yesterday\" client got the [[invoice]]:",
+ "contact": "Client",
+ "messages": [
+  {"from": "them", "t": "Got the invoice", "at": 0.2, "typing": false},
+  {"from": "us", "t": "Great!", "at": 1.6},
+  {"from": "them", "t": "Quick question", "at": 3.0},
+  {"from": "them", "t": "Why is it so long?", "at": 4.3},
+  {"from": "us", "t": "You asked for every page on the homepage", "at": 5.9},
+  {"from": "them", "t": "Ok but can it be one line", "at": 7.6},
+  {"from": "us", "t": "...the invoice?", "at": 9.0}
+ ],
+ "end": {"at": 10.8, "line": "Part 5: he wants a [[discount.]]", "cta": "FOLLOW FOR PART 5"}
+}

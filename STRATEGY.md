@@ -5,6 +5,52 @@ Rule from the owner: **keep changing the strategy and follow what works.**
 
 ---
 
+## Run of Sat 12 Dec 2026 · all 9 December posts published → plan Tue 15 – Fri 18 Dec (4 posts)
+
+**Status:** 1–11 Dec: 9 of 9 published (no ERROR). December budget: **9 of 20 used, 11 left** → 4 this week, 4 (21–24 Dec), 3 (28–31 Dec).
+The owner's 3 IG + 10 TikTok a day still needs a higher Metricool plan (20 publications/month cap).
+
+**TikTok, 8–11 Dec (3 videos) + update:**
+| Video | Views | Likes |
+|---|---|---|
+| chat-christmas-campaign (Thu 10, 10:00) – seasonal | **571** | 3 |
+| chat-the-brief-part-3 (Tue 8, 10:00) – series | 541 | 2 |
+| chat-friday-5pm (Fri 11, 10:00) | 526 | 2 |
+| meme-great-exposure (Sat 5, 10:00), now measured | 574 | 5 |
+| part 2 for reference (1 Dec) | 1751 | 5 |
+| chat-start-over (3 Dec) – worst of the month | 328 | 2 |
+Comments/shares 0 on all; watch-time/completion still not returned. TikTok followers: 7, flat this week.
+→ **Series lift faded** (part 2 1751 → part 3 541). Every video now lands in a tight 526–574 band = the account's new floor
+(was 180–330 a month ago). Seasonal hook (571) ≈ evergreen (526): no clear win. Memes perform as well as chats.
+
+**Instagram, 8–11 Dec (1 Trial Reel):**
+| Reel | Reach | Views | Avg watch | Skip rate |
+|---|---|---|---|---|
+| chat-the-brief-part-2 TRIAL REEL (Wed 9, 10:00) | **68** | 82 | **4.8 s** | **62.9 %** |
+| chat-the-brief cross-post REEL (2 Dec) | 43 | 55 | 3.9 s | 78.6 % |
+| meme-likes-zero-dms REEL (4 Dec) | 30 | 57 | 4.3 s | 71.0 % |
+Account reach jumped to **381 on 9 Dec** (30–65 on other days) — the Trial Reel's non-follower reach shows at account level more than in the Reel row.
+Followers 377 → 376.
+→ **Trial Reel = partial win:** best skip rate ever (62.9 %, baseline 93 %), best Reel reach this month, account-reach spike ×6–10.
+Did not hit the 300-reach target on the Reel row, so keep testing.
+
+**Decisions:**
+1. Keep 10:00 as the default (Metricool best time Tue–Fri peaks at 10 and 18).
+2. IG: every Reel goes out as a **Trial Reel** for now.
+3. TikTok: series continues one more part (part 4 "the invoice") — if it lands under ~600 again, end the series and move on.
+4. Mix memes and chats 50/50 (meme 574 = best of the last 4).
+
+**Experiments (15–18 Dec):**
+- **TikTok – 18:00 slot:** Thu 17 meme-out-of-office-december at 18:00 (the other Metricool peak). Compare with the 526–574 floor at 10:00.
+- **TikTok – series test:** Tue 15 chat-the-brief-part-4 (part 3 dropped to 541). Success = > 700 views.
+- **IG – 2nd Trial Reel, seasonal:** Wed 16, 10:00 cross-post of chat-christmas-campaign (TikTok 571 on 10 Dec, 6 days apart).
+  Success = reach > 68 and skip < 70 %.
+- Control: Fri 18 meme-pick-this-up-in-january at 10:00.
+
+**Plan files:** `weeks/2026-12-15.json` (1 IG Trial Reel), `weeks/tiktok-2026-12-15.json` (3 TikToks). Budget left after this week: 7.
+
+---
+
 ## Run of Sat 5 Dec 2026 · publishing works again (cap reset on 1 Dec) → plan Tue 8 – Fri 11 Dec (4 posts)
 
 **Status:** all 5 posts of 1–5 Dec published on time (no ERROR). December budget: **5 of 20 used, 15 left for 6–31 Dec**

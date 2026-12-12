@@ -1,0 +1,35 @@
+[
+ {
+  "date": "2026-12-15T10:00:00",
+  "network": "tiktok",
+  "type": "VIDEO",
+  "path": "tiktok/chat-the-brief-part-4.mp4",
+  "format": "chat",
+  "experiment": "series part 4 (part 2 = 1751, part 3 = 541): does the series still lift?",
+  "title": "the brief client got the invoice 💀 part 4",
+  "text": "part 4: he got the invoice. he has a question 💀 part 5?\n\n#clientsbelike #agencylife #freelancer #designerlife #invoice #sparkvision #fyp",
+  "new": true
+ },
+ {
+  "date": "2026-12-17T18:00:00",
+  "network": "tiktok",
+  "type": "VIDEO",
+  "path": "tiktok/meme-out-of-office-december.mp4",
+  "format": "meme",
+  "experiment": "time slot 18:00 vs our usual 10:00",
+  "title": "turning on out of office in december 😌",
+  "text": "the last december post is scheduled. out of office: ON 😌 who else is counting the days?\n\n#agencylife #socialmediamanager #outofoffice #december #relatable #sparkvision #fyp",
+  "new": true
+ },
+ {
+  "date": "2026-12-18T10:00:00",
+  "network": "tiktok",
+  "type": "VIDEO",
+  "path": "tiktok/meme-pick-this-up-in-january.mp4",
+  "format": "meme",
+  "experiment": "seasonal meme, control slot 10:00",
+  "title": "\"let's pick this up in january\" 🎁",
+  "text": "\"let's pick this up in january\" best gift a client can give 🎁 tag a freelancer who needs this\n\n#clientsbelike #freelancer #agencylife #holidayseason #relatable #sparkvision #fyp",
+  "new": true
+ }
+]
