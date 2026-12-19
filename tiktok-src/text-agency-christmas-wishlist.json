@@ -1,0 +1,115 @@
+{
+ "type": "text",
+ "tag": "WISHLIST",
+ "duration": 14.0,
+ "music_seed": 251,
+ "scenes": [
+  {
+   "start": 0.0,
+   "end": 2.4,
+   "lines": [
+    {
+     "t": "AGENCY CHRISTMAS WISHLIST",
+     "cls": "kick"
+    },
+    {
+     "t": "Dear",
+     "size": 140
+    },
+    {
+     "t": "[[Santa,]]",
+     "size": 140
+    }
+   ]
+  },
+  {
+   "start": 2.4,
+   "end": 4.6,
+   "lines": [
+    {
+     "t": "NO. 1",
+     "cls": "kick"
+    },
+    {
+     "t": "A clear",
+     "size": 140
+    },
+    {
+     "t": "[[brief]]",
+     "size": 140
+    }
+   ]
+  },
+  {
+   "start": 4.6,
+   "end": 6.8,
+   "lines": [
+    {
+     "t": "NO. 2",
+     "cls": "kick"
+    },
+    {
+     "t": "One round",
+     "size": 140
+    },
+    {
+     "t": "of [[feedback]]",
+     "size": 140
+    }
+   ]
+  },
+  {
+   "start": 6.8,
+   "end": 9.0,
+   "lines": [
+    {
+     "t": "NO. 3",
+     "cls": "kick"
+    },
+    {
+     "t": "Invoices paid",
+     "size": 140
+    },
+    {
+     "t": "[[on time]]",
+     "size": 140
+    }
+   ]
+  },
+  {
+   "start": 9.0,
+   "end": 11.2,
+   "lines": [
+    {
+     "t": "NO. 4",
+     "cls": "kick"
+    },
+    {
+     "t": "\"You're the",
+     "size": 140
+    },
+    {
+     "t": "[[expert.\"]]",
+     "size": 140
+    }
+   ]
+  },
+  {
+   "start": 11.2,
+   "end": 14.0,
+   "center": true,
+   "lines": [
+    {
+     "logo": true
+    },
+    {
+     "t": "Happy holidays.",
+     "cls": "sub"
+    },
+    {
+     "pill": "FOLLOW FOR MORE"
+    }
+   ]
+  }
+ ]
+}

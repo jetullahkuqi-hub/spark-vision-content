@@ -101,6 +101,7 @@ Read `BRAND.md` and `STRATEGY.md` before doing anything.
 - 5 Dec 2026: cap reset worked — all 5 posts of 1–5 Dec published. Keep a running count: Dec used 5 (1–5) + 4 scheduled (8–11) = 9/20.
   Instagram `TRIAL_REEL` is accepted by Metricool (`shareTrialAutomatically` comes back false = stays a trial unless shared in the IG app).
 - 12 Dec 2026: Dec used 9 (1–11, all published) + 4 scheduled (15–18) = 13/20. Trial Reel on 9 Dec: skip 62.9 %, account reach spike 381.
+- 19 Dec 2026: Dec used 13 (1–18, all published) + 4 scheduled (21–24) = 17/20 → 3 left for 28–31 Dec. TikTok 18:00 beat 10:00 (745 vs ≤576).
 - Mixkit pages may be blocked from the cloud session's web fetch; if so, don't fetch them another way — reuse the licensed clips in `stock/` with new jokes.
 
 ## Don'ts

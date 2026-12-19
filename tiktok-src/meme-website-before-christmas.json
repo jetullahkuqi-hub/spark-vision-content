@@ -1,0 +1,12 @@
+{
+ "type": "meme",
+ "music_seed": 103,
+ "caption": "Client on December 21: \"Can we launch the new website [[before Christmas?]]\"",
+ "clip": "stock/mixkit-25575.mp4",
+ "start": 1.0,
+ "length": 7.0,
+ "cx": 0.5,
+ "cy": 0.45,
+ "end": {"line": "Planning beats [[panic.]]", "cta": "FOLLOW FOR MORE", "length": 2.2},
+ "cap_size": 72
+}

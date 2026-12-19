@@ -1,0 +1,12 @@
+{
+ "type": "meme",
+ "music_seed": 117,
+ "caption": "Me \"on holiday\" checking if the scheduled posts [[actually went out]]",
+ "clip": "stock/mixkit-4908.mp4",
+ "start": 0.5,
+ "length": 7.0,
+ "cx": 0.5,
+ "cy": 0.5,
+ "end": {"line": "Out of office. [[Mostly.]]", "cta": "FOLLOW FOR MORE", "length": 2.2},
+ "cap_size": 72
+}

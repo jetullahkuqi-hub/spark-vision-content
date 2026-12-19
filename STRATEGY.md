@@ -5,6 +5,43 @@ Rule from the owner: **keep changing the strategy and follow what works.**
 
 ---
 
+## Run of Sat 19 Dec 2026 · all 13 December posts published → plan Mon 21 – Thu 24 Dec (4 posts)
+
+**Status:** 1–18 Dec: 13 of 13 published (no ERROR). December budget: **13 of 20 used, 7 left** → 4 this week (21–24), 3 for 28–31 Dec.
+The owner's 3 IG + 10 TikTok a day still needs a higher Metricool plan (20 publications/month cap).
+
+**TikTok, 15–18 Dec (3 videos):**
+| Video | Views | Likes |
+|---|---|---|
+| meme-out-of-office-december (Thu 17, **18:00**) – slot experiment | **745** — best since 1 Dec | 0 |
+| meme-pick-this-up-in-january (Fri 18, 10:00) | 341 (only ~1 day old) | 2 |
+| chat-the-brief-part-4 (Tue 15, 10:00) – series | **216** — worst of the month | 2 |
+Updated: christmas-campaign 576, friday-5pm 534, part 3 544. Comments/shares 0; reach/watch-time not returned. Followers 7, flat.
+→ **18:00 won** (745 vs the 526–576 floor at 10:00). **Series is over** (1751 → 544 → 216). Memes ≥ chats again.
+
+**Instagram, 15–18 Dec (1 Trial Reel):**
+| Reel | Reach | Views | Avg watch | Skip |
+|---|---|---|---|---|
+| chat-christmas-campaign TRIAL REEL (Wed 16, 10:00) | 0 in the Reel row | 0 | – | – |
+| chat-the-brief-part-2 TRIAL REEL (9 Dec), updated | 69 | 83 | 4.8 s | 62.0 % |
+Account reach jumped to **334 on 16 Dec** (22–29 on other days; 118 on 17 Dec) — same pattern as the first Trial Reel (381):
+Trial Reel reach shows at account level, not in the Reel row. Followers 376, flat (0 gained / 0 lost).
+→ Trial Reels reliably give a ×10 account-reach spike but no followers. Keep them; judge them by account reach + followers.
+
+**Decisions:**
+1. **TikTok default slot moves to 18:00** (Metricool best time: 10 and 18 almost tied; our own data: 18:00 won).
+2. End the "brief client" series. Memes first, chats second.
+3. IG stays on Trial Reels, now judged by account reach that day.
+
+**Experiments (21–24 Dec):**
+- **TikTok – kinetic text is back:** Thu 24, 12:00 *text-agency-christmas-wishlist* (first text video since November; 12:00 = 3rd Metricool peak, tested on Christmas Eve when 18:00 is likely dead). Compare with the memes at 18:00.
+- **TikTok – confirm 18:00:** Mon 21 *meme-website-before-christmas* and Tue 22 *meme-checking-posts-on-holiday*, both 18:00. Success = both > 576 (best 10:00 result of the month).
+- **IG – meme Trial Reel at 18:00:** Wed 23 cross-post of meme-out-of-office-december (TikTok 745 on 17 Dec, 6 days apart). Success = account reach that day > 381 or ≥ 1 new follower.
+
+**Plan files:** `weeks/2026-12-21.json` (1 IG Trial Reel), `weeks/tiktok-2026-12-21.json` (3 TikToks). Budget left after this week: 3 (28–31 Dec).
+
+---
+
 ## Run of Sat 12 Dec 2026 · all 9 December posts published → plan Tue 15 – Fri 18 Dec (4 posts)
 
 **Status:** 1–11 Dec: 9 of 9 published (no ERROR). December budget: **9 of 20 used, 11 left** → 4 this week, 4 (21–24 Dec), 3 (28–31 Dec).

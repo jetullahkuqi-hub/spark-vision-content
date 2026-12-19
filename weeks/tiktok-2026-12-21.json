@@ -1,0 +1,35 @@
+[
+ {
+  "date": "2026-12-21T18:00:00",
+  "network": "tiktok",
+  "type": "VIDEO",
+  "path": "tiktok/meme-website-before-christmas.mp4",
+  "format": "meme",
+  "experiment": "18:00 becomes the default (out-of-office at 18:00 = 745 vs 216-341 at 10:00)",
+  "title": "\"can we launch before christmas?\" 😭",
+  "text": "december 21. \"can we launch the new website before christmas?\" 😭 tag someone who got this message\n\n#clientsbelike #webdesign #agencylife #freelancer #christmas #sparkvision #fyp",
+  "new": true
+ },
+ {
+  "date": "2026-12-22T18:00:00",
+  "network": "tiktok",
+  "type": "VIDEO",
+  "path": "tiktok/meme-checking-posts-on-holiday.mp4",
+  "format": "meme",
+  "experiment": "meme at 18:00, second data point for the new slot",
+  "title": "me \"on holiday\" checking the scheduled posts 👀",
+  "text": "out of office. mostly 👀 who else checks if the posts went out?\n\n#socialmediamanager #agencylife #holidayseason #relatable #contentcreator #sparkvision #fyp",
+  "new": true
+ },
+ {
+  "date": "2026-12-24T12:00:00",
+  "network": "tiktok",
+  "type": "VIDEO",
+  "path": "tiktok/text-agency-christmas-wishlist.mp4",
+  "format": "text",
+  "experiment": "kinetic text format back (first since Nov) + 12:00 slot on Christmas Eve",
+  "title": "an agency's christmas wishlist 🎄",
+  "text": "dear santa, just 4 things 🎄 what's on yours?\n\n#agencylife #christmaswishlist #clientsbelike #freelancer #socialmediamanager #sparkvision #fyp",
+  "new": true
+ }
+]
