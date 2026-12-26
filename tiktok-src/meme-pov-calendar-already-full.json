@@ -1,0 +1,16 @@
+{
+ "type": "meme",
+ "music_seed": 157,
+ "caption": "POV: you open the January content calendar and it's [[already done]]",
+ "clip": "stock/mixkit-43832.mp4",
+ "start": 0.0,
+ "length": 3.2,
+ "cx": 0.5,
+ "cy": 0.45,
+ "end": {
+  "line": "Planned in [[December.]]",
+  "cta": "FOLLOW FOR MORE",
+  "length": 2.2
+ },
+ "cap_size": 72
+}

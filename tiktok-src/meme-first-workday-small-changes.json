@@ -1,0 +1,16 @@
+{
+ "type": "meme",
+ "music_seed": 149,
+ "caption": "First workday of the year and the client already sent [[\"a few small changes\"]]",
+ "clip": "stock/mixkit-25595.mp4",
+ "start": 5.0,
+ "length": 7.0,
+ "cx": 0.5,
+ "cy": 0.45,
+ "end": {
+  "line": "New year. Same [[feedback.]]",
+  "cta": "FOLLOW FOR MORE",
+  "length": 2.2
+ },
+ "cap_size": 68
+}

@@ -5,6 +5,49 @@ Rule from the owner: **keep changing the strategy and follow what works.**
 
 ---
 
+## Run of Sat 26 Dec 2026 · all 17 December posts published → plan Mon 28 Dec – Mon 4 Jan (5 posts)
+
+**Status:** 1–24 Dec: 17 of 17 published (no ERROR). December budget: **17 of 20 used, 3 left** → 28, 29, 30 Dec.
+January budget opens 1 Jan (20) → 2 used here (2 and 4 Jan), 18 left for the rest of January.
+The owner's 3 IG + 10 TikTok a day still needs a higher Metricool plan (20 publications/month cap) — not produced at full volume on purpose.
+Mixkit pages were blocked from the cloud web fetch again → reused licensed clips not used in the last 2 weeks.
+
+**TikTok, 21–24 Dec (3 videos) + updates:**
+| Video | Views | Likes |
+|---|---|---|
+| meme-pick-this-up-in-january (Fri 18, **10:00**), matured | **758** — best of the run | 4 |
+| meme-out-of-office-december (Thu 17, 18:00), matured | 751 | 0 |
+| meme-website-before-christmas (Mon 21, 18:00) | 741 | 2 |
+| meme-checking-posts-on-holiday (Tue 22, 18:00) | 736 | 4 |
+| text-agency-christmas-wishlist (Thu 24, 12:00) – experiment | **434** — worst of the week | 1 |
+Comments/shares 0 on all; reach / watch-time / saves still not returned by the API. Followers 7, flat.
+→ **Memes = new floor ~740–760** (4 in a row, chats 526–579, text 434). The 10:00 meme matured to 758, so **18:00 is not better than 10:00** —
+the earlier "18:00 won" was an early read on a younger 10:00 video. Kinetic text lost again (Christmas Eve may have hurt too) → drop text.
+
+**Instagram, 21–24 Dec (1 Trial Reel):**
+| Reel | Reach | Views | Avg watch | Skip |
+|---|---|---|---|---|
+| meme-out-of-office TRIAL REEL (Wed 23, **18:00**) – experiment | **8** | 10 | 2.5 s | 71.4 % |
+| chat-christmas-campaign TRIAL REEL (16 Dec, 10:00) | 0 in row, account reach **334** that day | | | |
+Account reach on 23 Dec: **26** (no spike; 15–49 on normal days). Followers 376 → 377 (+1 on 21 Dec).
+→ **Experiment failed**: meme Trial Reel at 18:00 got no non-follower push. Both 10:00 Trial Reels (chat) gave ×10 spikes. Unknown yet: slot or format.
+
+**Decisions:**
+1. **TikTok = memes only** for now (best format 5 weeks running). Chat skits only as a sequel/series; text dropped.
+2. TikTok slot: 10:00 default (Metricool peak Tue–Fri), keep one 18:00 per week as a control.
+3. IG Trial Reels go back to **10:00**.
+
+**Experiments (28 Dec – 4 Jan):**
+- **IG – isolate slot vs format:** Tue 29, 10:00 Trial Reel cross-post of meme-checking-posts-on-holiday (TikTok 736 on 22 Dec, 7 days apart).
+  Spike (account reach > 300) = the slot was the problem; no spike = memes don't work as Trial Reels → back to chat Trial Reels.
+- **TikTok – POV hook + 5 s meme on a Saturday:** Sat 2 Jan *meme-pov-calendar-already-full* (shortest meme so far, positive twist instead of a complaint).
+- **TikTok – 10:00 vs 18:00 control:** Mon 28 *meme-working-this-week* 10:00 vs Wed 30 *meme-post-consistently-2027* 18:00 (compare after 7 days, not 2).
+- Mon 4 Jan 10:00 *meme-first-workday-small-changes* (timely hook).
+
+**Plan files:** `weeks/2026-12-28.json` (1 IG Trial Reel), `weeks/tiktok-2026-12-28.json` (4 TikToks).
+
+---
+
 ## Run of Sat 19 Dec 2026 · all 13 December posts published → plan Mon 21 – Thu 24 Dec (4 posts)
 
 **Status:** 1–18 Dec: 13 of 13 published (no ERROR). December budget: **13 of 20 used, 7 left** → 4 this week (21–24), 3 for 28–31 Dec.

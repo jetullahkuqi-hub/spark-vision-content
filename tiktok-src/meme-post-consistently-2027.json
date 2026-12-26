@@ -1,0 +1,16 @@
+{
+ "type": "meme",
+ "music_seed": 139,
+ "caption": "Brands promising to \"post consistently in 2027\" when their last post was [[in March]]",
+ "clip": "stock/mixkit-4760.mp4",
+ "start": 0.0,
+ "length": 6.5,
+ "cx": 0.5,
+ "cy": 0.45,
+ "end": {
+  "line": "Consistency is a [[plan]], not a resolution.",
+  "cta": "FOLLOW FOR MORE",
+  "length": 2.2
+ },
+ "cap_size": 68
+}

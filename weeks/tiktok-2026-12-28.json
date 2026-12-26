@@ -1,0 +1,46 @@
+[
+ {
+  "date": "2026-12-28T10:00:00",
+  "network": "tiktok",
+  "type": "VIDEO",
+  "path": "tiktok/meme-working-this-week.mp4",
+  "format": "meme",
+  "experiment": "slot check: meme at 10:00 (pick-this-up at 10:00 matured to 758 = same as 18:00 memes)",
+  "title": "\"you're working this week, right?\" 💀",
+  "text": "december 28. \"you're working this week, right?\" 💀 tag someone who got this text\n\n#clientsbelike #agencylife #freelancer #holidayseason #relatable #sparkvision #fyp",
+  "new": true
+ },
+ {
+  "date": "2026-12-30T18:00:00",
+  "network": "tiktok",
+  "type": "VIDEO",
+  "path": "tiktok/meme-post-consistently-2027.mp4",
+  "format": "meme",
+  "experiment": "slot check: meme at 18:00 vs Mon 10:00",
+  "title": "\"we'll post consistently in 2027\" 😂",
+  "text": "\"this year we'll post consistently\" last post: march 😂 tag a brand that needs to hear this\n\n#newyearresolution #socialmediamarketing #smallbusiness #contentcreator #relatable #sparkvision #fyp",
+  "new": true
+ },
+ {
+  "date": "2027-01-02T10:00:00",
+  "network": "tiktok",
+  "type": "VIDEO",
+  "path": "tiktok/meme-pov-calendar-already-full.mp4",
+  "format": "meme",
+  "experiment": "POV hook + short 5 s meme + Saturday slot",
+  "title": "pov: january is already planned 😍",
+  "text": "pov: january's content is already planned 😍 rare. but it happens. is yours?\n\n#pov #contentcalendar #socialmediamanager #newyear #agencylife #sparkvision #fyp",
+  "new": true
+ },
+ {
+  "date": "2027-01-04T10:00:00",
+  "network": "tiktok",
+  "type": "VIDEO",
+  "path": "tiktok/meme-first-workday-small-changes.mp4",
+  "format": "meme",
+  "experiment": "timely hook on the first workday of the year",
+  "title": "first workday. \"a few small changes\" 🙃",
+  "text": "first workday of the year. \"just a few small changes\" 🙃 who got this already?\n\n#clientsbelike #designerlife #agencylife #freelancer #newyear #sparkvision #fyp",
+  "new": true
+ }
+]

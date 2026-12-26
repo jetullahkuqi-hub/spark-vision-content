@@ -1,0 +1,16 @@
+{
+ "type": "meme",
+ "music_seed": 131,
+ "caption": "Client on December 28: \"You're [[working this week]], right?\"",
+ "clip": "stock/mixkit-39854.mp4",
+ "start": 1.0,
+ "length": 7.0,
+ "cx": 0.5,
+ "cy": 0.45,
+ "end": {
+  "line": "Technically on [[holiday.]]",
+  "cta": "FOLLOW FOR MORE",
+  "length": 2.2
+ },
+ "cap_size": 76
+}
